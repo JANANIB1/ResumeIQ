@@ -1,0 +1,20 @@
+# Web framework
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# Config
+python-dotenv==1.0.1
+pydantic==2.7.1
+pydantic-settings==2.2.1
+
+# PDF parsing (in-memory, no disk writes)
+PyMuPDF==1.24.3
+
+# AI — google-genai new unified SDK (requires httpx>=0.28.1)
+google-genai==1.16.0
+
+# Database / Auth
+# supabase>=2.15.0 allows httpx<0.29; pinned to resolve conflict with google-genai
+supabase==2.15.3
+httpx==0.28.1
